@@ -17,7 +17,7 @@ PS3 『Another Century's Episode R』 **일본판** — 게임 ID `BLJS10081`
    <게임 폴더>\PS3_GAME\USRDIR
    ```
 3. 그 안에 `GAMEDATA.BHD`, `GAMEDATA.BDT`, `LAUNCHDATA.BND`, `MISSION` 폴더가 있어야 합니다.
-   원본 152개 파일의 정확한 크기와 SHA-256은 [manifest.json](../manifest.json)에
+   원본 152개 파일의 정확한 크기와 SHA-256은 [manifest.json](https://github.com/kimjh-eclipse/acer-korean/blob/main/manifest.json)에
    `source_size` / `source_sha256`으로 전부 기록되어 있습니다.
 4. `GAMEDATA.BDT`는 4.3GB입니다. 설치 스크립트가 임시 파일에 패치를 적용한 뒤
    교체하므로, 대상 드라이브에 최소 5GB의 여유 공간이 있어야 합니다.

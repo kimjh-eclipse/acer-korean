@@ -117,6 +117,12 @@ Scaleform SWF 한글 글리프 이식 방법을 정리했습니다.
 
 - [파이프라인 도구](tools/README.md) — 추출·번역·폰트·빌드·검증 스크립트 전체
 
+## 만든 사람
+
+이 패치는 롬 구조 규명·번역·재조립 파이프라인을 Claude가, 실기 렌더러 동작 추적 등
+동적 분석을 Codex가 맡아 함께 만들었습니다. 메뉴 폰트의 SWF contour 버그
+([Scaleform 폰트 한글화](docs/font.md))는 Codex가 실기 렌더러 비교로 원인을 규명했습니다.
+
 ## 라이선스
 
 이 저장소의 문서와 스크립트는 [Apache License 2.0](LICENSE)을 따릅니다.

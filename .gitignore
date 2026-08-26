@@ -1,0 +1,24 @@
+# --- 게임 원본 데이터 · 추출물 (절대 커밋 금지) ---
+*.BDT
+*.BHD
+*.BND
+*.orig
+*.iso
+*.dds
+*.dat
+
+# --- 대용량 빌드 산출물 · 폰트/이미지 덤프 ---
+census/
+font_out/
+img_out/
+release_build/
+release_assets/
+backup_original_*/
+_patch_tmp_*/
+*.log
+
+# --- 기타 ---
+tools/__pycache__/
+__pycache__/
+*.pyc
+.venv/
